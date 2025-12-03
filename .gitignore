@@ -1,0 +1,48 @@
+# Modèles entraînés (trop lourds pour GitHub)
+DreamBooth_ECommerce/trained_model/
+*.pth
+*.bin
+*.safetensors
+
+# Images générées
+DreamBooth_ECommerce/class_images/
+DreamBooth_ECommerce/training_images/
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.log
+.Python
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+*.tmp
+*.temp
+~*
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Accelerate cache
+.accelerate/
